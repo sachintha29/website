@@ -5,3 +5,5 @@ _site/
 .jekyll-metadata
 `Gemfile.lock
 vendor/*
+config.bat
+node_modules

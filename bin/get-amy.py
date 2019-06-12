@@ -2,6 +2,7 @@
 
 '''Fetch info about workshops, airports, etc. from AMY.'''
 
+import utils.session
 import argparse
 import sys
 import time
