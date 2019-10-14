@@ -6,3 +6,5 @@ _site/
 `Gemfile.lock
 vendor/*
 /Gemfile.lock
+config.bat
+node_modules
